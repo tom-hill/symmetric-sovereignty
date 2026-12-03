@@ -64,7 +64,7 @@ The long and short of it, is that you move away from guess work, into a forecast
 ## What do I do now?
 
 1. First off, you need to go and gather your data on past delivery. When did work start on a project, when was it supposed to end, when did it actually end?
-2. Then go and model that using the Hill Equation, swapping the Ligand Concentration for your date difference, and the Hill coefficient for how strict you want your curve to be.
+2. Then go and model that using the Hill Equation, swapping the Ligand Concentration for your date difference, and the Hill coefficient for how strict you want your curve to be. Be careful to make sure you don't invert the curve: the later something is delivered, the lower its reliability should be.
 3. Take your reliability scores, and average them to get your indicative reliability score.
 4. Take the same date period for the projects you selected, and create your average number of work items over a given period. (I find 2 weeks work, but you can do days, weeks, months, whatever you like, just consider how granular you want your predictions to be.)
 5. Break down the projects you want to forecast delivery for into the number of work items.
