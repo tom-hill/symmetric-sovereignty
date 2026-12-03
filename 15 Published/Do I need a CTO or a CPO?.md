@@ -61,7 +61,7 @@ Underneath it, this is about communication. Most problems are people problems, a
 [Ask where work waits](https://www.reyor.co.uk/desk/why-are-my-developers-slow-to-ship/). It normally waits in one (or more) of three places:
 
 - **on deciding what to build:** priorities change weekly, the team builds things nobody uses, and every customer request feels urgent. That's a product gap;
-- **on building it:** the priorities are clear, but releases are slow, things break, and estimates mean little. That's an engineering gap;
+- **on building it:** the priorities are clear, but releases are slow, things break, and [estimates mean little](https://www.reyor.co.uk/desk/why-do-our-deadlines-keep-slipping/). That's an engineering gap;
 - **in the handover between the two:** the plan and the team's capacity disagree, work arrives half-defined, and decisions wait for someone to be free. That's the gap between them, and you need both disciplines, in one person.
 
 Seventy engineers in six teams were shipping on a three-month cycle when I arrived. Everyone had agreed the problem was speed. Nobody had asked what was actually slowing it down. It was confusion, not effort, and [three months became two weeks or less](https://www.reyor.co.uk/work/) because of clarity, not because anyone pushed harder.

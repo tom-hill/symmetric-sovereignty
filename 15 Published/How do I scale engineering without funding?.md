@@ -53,7 +53,7 @@ A post-merger engineering team of a little over 30 people was working in silos a
 
 Most problems are people problems, and most people problems are communication problems. Predictable delivery starts with everyone knowing what's been promised, to whom, and by when … and feeling safe to say early when it won't happen.
 
-Then when things feel stable, I have an entire technique and framework for taking that predictability to new levels, really refining that delivery engine. It's based on [the Hill equation](https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)) (not mine), data-driven probabilistic forecasting, and a simple work classification system. It helps you plan and predict delivery more accurately, then gives you a way to measure it, so you can change how you work, refine your approach, and see the impact on both speed and reliability. It sounds really complicated (and it was to create) but it's not to use.
+Then when things feel stable, I have an entire technique and framework for taking that predictability to new levels, really refining that delivery engine. It's based on [the Hill equation](https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)) (not mine), [data-driven probabilistic forecasting](https://www.reyor.co.uk/desk/why-do-our-deadlines-keep-slipping/), and a simple work classification system. It helps you plan and predict delivery more accurately, then gives you a way to measure it, so you can change how you work, refine your approach, and see the impact on both speed and reliability. It sounds really complicated (and it was to create) but it's not to use.
 
 ## How do I grow leaders instead of hiring them?
 

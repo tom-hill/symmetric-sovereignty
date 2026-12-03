@@ -38,6 +38,32 @@ Four separate questions have now landed on the same shape: govern the process, n
 >
 > If that generalises, the framework is not procedural so much as **locus-bounded**, and the Part 8 test below should be run with it in hand: does the venture capital objection reduce to foreclosure, or to *capital constraining what is the founder's rather than its own*?
 
+## A sixth arrival, and a test of the fifth — 2026-12-03
+
+> [!claude]
+> **The sixth tests the fifth's own reading, in a case where the money points the other way.** In *Why do our deadlines keep slipping?* Tom sets out his forecasting method in six steps and deliberately leaves out the calibration. Asked about it:
+>
+> > I deliberately don't want to give them the exact formula I use so that they have to do some work to make it work. Otherwise I am essentially giving away my IP?
+>
+> **On its own, that is not evidence of anything.** Keeping a method back is what every consultant does, and it serves him. The fifth arrival counted because Tom paid for a principle; this costs him nothing. A reading that every self-interested choice confirms has stopped being tested.
+>
+> **The evidence is in what he added and what was already there.** He didn't leave the gap as a trap. He asked for one sentence so that a reader doing the work can't build the curve upside down:
+>
+> > For step 2, we probably just need to add a note to be careful to make sure that you don't invert the curve and make sure later has a lower reliability outcome.
+>
+> And the ask already says the formula exists: *"including access to the exact formulas and tools I use"*. So the withholding is declared, and the outline is made safe to use as an outline.
+>
+> **That gives the locus reading its first refinement.** There are two ways to hold something back:
+>
+> - **A recipe that looks complete and quietly fails** caps what is his, but it also reaches into the reader's side. Their decision to build it themselves rests on something false, so it is not really theirs.
+> - **An outline that says it is an outline** caps only what is his. The reader keeps the choice to do the work or to ask, and makes it knowing what they have.
+>
+> The line between them is not *how much* is held back but **whether the holding back is visible**. That is Tom's own line from the fifth arrival, *"I'm not going to try and force them or trick them"*: force forecloses the reader's options, and a trick corrupts the information they choose on. Both cross onto the reader's side, one openly and one hidden.
+>
+> So the candidate form becomes **cap what is ours, never what is theirs, and let them see where the cap is.** Visibility may be what keeps a constraint on one's own side. But this is two arrivals from one domain, both commercial and both Tom's own conduct, so it is a sharper hypothesis, not a finding. It needs an arrival from the ethics before it means more.
+>
+> **The question it leaves for the Part 8 test.** If visibility is part of the rule, is some of the venture capital objection that the terms that will constrain a founder are not visible to them when they choose? That would make it a question about disclosure, not about capital. Tom's answer to that may say whether the objection is to the money or to the way it is offered. → [[OQ-03 VC Critique — Mechanism or Scale]]
+
 ## The evidence, both ways
 
 **The notebook is morally confident.** Strength *"using it exclusively to protect and elevate the strength of others, never to dominate, exploit or force."* That is a substantive prohibition, not a procedure. So is *"the standardised stillness sold as peace is the deeper danger."* So is the whole of [[Part 8 — The Model for Modern Business is Broken]], which is a judgement about other people's businesses delivered without hedging.

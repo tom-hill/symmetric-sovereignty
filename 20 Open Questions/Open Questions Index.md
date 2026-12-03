@@ -46,7 +46,7 @@ The four questions the vault recorded as "queued from the last deep session" wer
 ## From sessions
 | # | Question | Status |
 |---|---|---|
-| [[OQ-19 Am I Still Writing the Philosophy I Started]] | Four questions have landed on *govern the process, not the substance*. Is that the philosophy, or a drift from it? | open |
+| [[OQ-19 Am I Still Writing the Philosophy I Started]] | Six arrivals have landed on *govern the process, not the substance*. The last two, from the commercial practice, sharpen it into a rule about whose side a constraint sits on, and whether it is visible. Is that the philosophy, or a drift from it? | open |
 | [[OQ-17 Can Sovereignty Be Netted]] | Is it legitimate to reduce sovereignty to protect it — and can the trade even be counted? | open |
 
 ## Questions not yet formed

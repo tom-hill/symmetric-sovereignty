@@ -29,7 +29,7 @@ Start here, because "slow" means different things to different people. To you it
 Two measures do most of the work:
 
 - how long a small change takes to go from an idea to a customer using it;
-- how often what was promised arrives when it was promised.
+- [how often what was promised arrives when it was promised](https://www.reyor.co.uk/desk/why-do-our-deadlines-keep-slipping/).
 
 Measure them before you change anything, so you can tell later whether what you changed helped. And don't trade one for the other. Google's DORA research has found that "speed and stability are not tradeoffs" ([DORA's software delivery performance metrics](https://dora.dev/guides/dora-metrics/)). The teams that ship most often tend to break things least.
 
