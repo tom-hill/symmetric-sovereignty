@@ -111,6 +111,6 @@ If you'd like help with it, this is what I do. In two weeks, find out whether yo
 
 Founders and CEOs of companies up to £20m in revenue that have grown on their own money, exist to do something rather than only to reach an exit, and want engineering to deliver more without raising. That's whether you're building to sell one day, to hand on, or to run for decades. And founders who've decided, from the start, to build this way.
 
-It isn't for companies that have already chosen growth at any costs, or for anyone looking for a CTO-for-hire to run sprints.
+It isn't for companies that have already chosen growth at any cost, or for anyone looking for a CTO-for-hire to run sprints.
 
 **[Let's find another way](https://www.reyor.co.uk/another-way/)**
