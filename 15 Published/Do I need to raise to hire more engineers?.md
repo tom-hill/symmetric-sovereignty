@@ -131,6 +131,6 @@ If you'd like help with it, that's what I do. In two weeks, find out whether you
 
 This is for founders and CEOs of companies that have grown on their own revenue, exist to do something rather than only to reach an exit, and are being told the next stage needs capital and more engineers.
 
-It isn't for VC-backed companies that have already chosen capital and hypergrowth, for private equity portfolio operations, or for anyone looking for a CTO to run sprints.
+It isn't for companies that have already chosen growth at any costs, or for anyone looking for a CTO-for-hire to run sprints.
 
 **[Let's find another way](https://www.reyor.co.uk/another-way/)**
