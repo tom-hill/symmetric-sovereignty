@@ -16,7 +16,7 @@ tags:
 ---
 # How do I grow without investors?
 
-The ethereal question of all founders as they try to build something. It comes from two places; Finding funding is hard, so even when you start out wanting it, you start to wonder how you grow without it; You want to grow your business, but growing it without a big pot of money is hard work, and you wonder if getting investment is the only choice.
+The eternal question of all founders as they try to build something. It comes from two places; Finding funding is hard, so even when you start out wanting it, you start to wonder how you grow without it; You want to grow your business, but growing it without a big pot of money is hard work, and you wonder if getting investment is the only choice.
 
 The TLDR; You do it through efficient, effective process, and utilising the profits that brings you.
 
