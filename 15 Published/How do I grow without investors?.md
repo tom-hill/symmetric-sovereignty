@@ -36,11 +36,11 @@ Not raising is not only normal, raising money is a rare exception.
 
 ## Will we grow slower?
 
-A reasonable next question. Maybe you even already knew that raising was the exception, not the norm. But the more surprising answer is: not in any significant way. The same data also points to an advantage beyond growth for not seeking investment.
+A reasonable next question. Maybe you even already knew that raising was the exception, not the norm. But the more surprising answer is: not by as much as you'd think. The same data also points to an advantage beyond growth for not seeking investment.
 
-According to [SaaS Capital’s 2026 survey of private SaaS companies](https://www.saas-capital.com/research/private-saas-company-growth-rate-benchmarks/), bootstrapped companies grew 20% vs 25% for equity-backed companies. And now for the good news: within that same survey, [83% of the bootstrapped companies were profitable or close to break-even, compared with only 52% of equity-backed companies](https://www.saas-capital.com/blog-posts/spending-benchmarks-for-private-b2b-saas-companies/).
+According to [SaaS Capital’s 2026 survey of private SaaS companies](https://www.saas-capital.com/research/private-saas-company-growth-rate-benchmarks/), bootstrapped companies grew 20% vs 25% for equity-backed companies. And now for the good news: within that same survey, [83% of the bootstrapped companies were profitable or close to break-even, compared with only 52% of equity-backed companies](https://www.saas-capital.com/blog-posts/spending-benchmarks-for-private-b2b-saas-companies/). (SaaS Capital lends to companies like these, so bear that in mind.)
 
-So, you will grow ever so slightly slower, but you will very likely be more profitable as you grow. Which, as a founder, is surely music to your ears right now?
+So, you may grow a little slower, but you're far more likely to be profitable as you grow. Which, as a founder, is surely music to your ears right now?
 
 And if you want the cherry on top, here are some companies that have gone this route and still become names you’ll likely recognise.
 
