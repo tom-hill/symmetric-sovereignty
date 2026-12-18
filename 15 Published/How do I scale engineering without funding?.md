@@ -91,7 +91,7 @@ When there's a true capacity constraint: the team is working on the right things
 
 I don't have a default for [who that hire should be](https://www.reyor.co.uk/desk/do-i-need-a-cto-or-a-cpo/). Every company, every team, every skill, and every objective is different. What I'd look at is the map. If it shows the bottleneck is people doing the work, hire. If it shows [waiting, decisions, or hand-offs](https://www.reyor.co.uk/desk/why-are-my-developers-slow-to-ship/), a new person adds to the queue.
 
-Pay for it with what the last improvement earned. When you've shipped faster, kept a customer, or freed capacity, the margin that creates is what funds the next person. That keeps your growth in step with your revenue. If you'd rather borrow for it, the first piece has [what debt changes, and what it doesn't](https://www.reyor.co.uk/desk/do-i-need-to-raise-to-hire-more-engineers/).
+Pay for it with what the last improvement earned. When you've shipped faster, kept a customer, or freed capacity, [the margin that creates is what funds the next person](https://www.reyor.co.uk/desk/how-do-i-grow-without-investors/). That keeps your growth in step with your revenue. If you'd rather borrow for it, the first piece has [what debt changes, and what it doesn't](https://www.reyor.co.uk/desk/do-i-need-to-raise-to-hire-more-engineers/).
 
 ## What does it cost to do it this way?
 

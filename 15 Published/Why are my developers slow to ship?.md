@@ -37,7 +37,7 @@ Measure them before you change anything, so you can tell later whether what you 
 
 Mostly into waiting. A piece of work waits for someone to decide what it should be, for a developer to be free, for a review, for a test environment, for a release that only happens once a month, or for an answer from the one person who knows.
 
-You can see it by following a few pieces of work from the moment someone asked for them to the moment a customer had them, and writing down how long each spent at each step. It's called a value stream map, and I describe how I do it in [how to scale engineering without funding](https://www.reyor.co.uk/desk/how-do-i-scale-engineering-without-funding/). The first time most founders see one, the surprise isn't how long the work takes. It's how little of that time anyone was actually working on it.
+You can see it by following a few pieces of work from the moment someone asked for them to the moment a customer had them, and writing down how long each spent at each step. It's called a [value stream map](https://www.reyor.co.uk/desk/how-do-i-grow-without-investors/), and I describe how I do it in [how to scale engineering without funding](https://www.reyor.co.uk/desk/how-do-i-scale-engineering-without-funding/). The first time most founders see one, the surprise isn't how long the work takes. It's how little of that time anyone was actually working on it.
 
 When you ask why the work was waiting, the answers usually come back to one of three things.
 

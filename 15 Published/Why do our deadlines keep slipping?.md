@@ -41,7 +41,7 @@ Yes it does. That story i told above, we turned things around, got delivery reli
 ## How do we ship more reliably?
 
 Now you know how reliable (or not) you are. But what can you do to actually improve it? There are many approaches, i've written in some depth in [how to scale engineering without funding](https://www.reyor.co.uk/desk/how-do-i-scale-engineering-without-funding/)
-about techniques for seeing where the delays are. So let's focus on some of the data we need to use in the above model.
+about techniques for [seeing where the delays are](https://www.reyor.co.uk/desk/how-do-i-grow-without-investors/). So let's focus on some of the data we need to use in the above model.
 
 The most critical one, that has the biggest impact on all of this. The number of work items we deliver. The fewer pieces of work, the higher the variance, the lower the reliability.
 

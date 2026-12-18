@@ -86,7 +86,7 @@ Then, sometimes, the mission. When the growth rate is set by someone else's mode
 
 And time. A raise takes months of your attention. Hiring takes months more, and new engineers take months after that to be fully useful. If headcount is how you grow, the next stage needs the next round.
 
-It's also rarer than it can feel. In 2024, UK small businesses closed about 5,400 equity deals between them ([British Business Bank, *Small Business Equity Tracker 2025*](https://www.investinperth.co.uk/files/Documents/small-business-equity-tracker-report-2025-2.69MB.pdf)), against about 2.7 million businesses registered for VAT or PAYE ([ONS, 2025](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/latest)). Most companies grow without it. You can too.
+It's also rarer than it can feel. In 2024, UK small businesses closed about 5,400 equity deals between them ([British Business Bank, *Small Business Equity Tracker 2025*](https://www.investinperth.co.uk/files/Documents/small-business-equity-tracker-report-2025-2.69MB.pdf)), against about 2.7 million businesses registered for VAT or PAYE ([ONS, 2025](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/latest)). [Most companies grow without it](https://www.reyor.co.uk/desk/how-do-i-grow-without-investors/). You can too.
 
 ## What if I borrow instead?
 
